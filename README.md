@@ -1,5 +1,7 @@
 # quantum_pricing_compilation
 
+[![DOI](https://zenodo.org/badge/1488258343.svg)](https://doi.org/10.5281/zenodo.24970559)
+
 Replication package and Python library (`qprice_compile`) for *"Hardware-Aware Quantum Compilation for Mixed-Sign Multilevel Retail Pricing"* (P. Chuklanov, 2026).
 
 The repository implements exact Walsh–Hadamard truncation audits and universal penalty-free surjective codes on the product simplex $`\Delta_K^M`$, an analytical analog noise-floor theory and exact Metropolis spectral-gap spectroscopy, sparse two-block alternating direction method of multipliers (ADMM) with Pegasus $`P_{16}`$ / Zephyr $`Z_{15}`$ minor-embedding and chain-break diagnostics, and gate-model QAOA compilation with encoding-native domain-wall $`XY`$ mixers, 57-qubit IBM Heavy-Hex SABRE routing, Richardson $`1{\times}/3{\times}`$ zero-noise extrapolation (ZNE), and strictly fractional-LP benchmarks on empirical Dominick's Finer Foods scanner panels. Classical exact solvers (`HiGHS`) and double-precision CPU metaheuristics (`Tabu`, `Swap-SA`) remain superior across all tested scales; the codebase studies hardware-aware compilation laws and failure boundaries rather than claiming quantum speedup.
@@ -107,7 +109,7 @@ Please cite the accompanying paper:
 
 > P. Chuklanov, "Hardware-Aware Quantum Compilation for Mixed-Sign Multilevel Retail Pricing," 2026.
 
-For the software and derived data package itself, a persistent Zenodo archival DOI will be assigned upon publication of the GitHub release. Machine-readable citation metadata is provided in `CITATION.cff` and `.zenodo.json`.
+For the software and derived data package itself, cite `quantum_pricing_compilation` 1.0.0 (2026), [doi:10.5281/zenodo.24970560](https://doi.org/10.5281/zenodo.24970560) (version 1.0.0) or [doi:10.5281/zenodo.24970559](https://doi.org/10.5281/zenodo.24970559) (all versions). Machine-readable citation metadata is provided in `CITATION.cff` and `.zenodo.json`.
 
 ## License
 
