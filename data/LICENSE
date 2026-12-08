@@ -1,0 +1,27 @@
+Creative Commons Attribution-NonCommercial 4.0 International (CC BY-NC 4.0)
+
+Copyright (c) 2026 Pavel Chuklanov
+
+The derived numerical point-of-sale (POS) cross-elasticity and margin matrices
+(`data/dominicks_matrices.npz`), empirical dataset summary (`data/runs/pos_datasets.json`),
+and aggregated benchmark run outputs (`data/runs/*.json`, `data/runs/MACHINE.md`)
+in this directory are licensed under the Creative Commons Attribution-NonCommercial
+4.0 International Public License (CC BY-NC 4.0).
+
+Summary of key terms (not a substitute for the full legal code):
+  - Attribution (BY): You must give appropriate credit to the author and paper,
+    provide a link to the license, and indicate if changes were made.
+  - NonCommercial (NC): You may not use this material for commercial purposes.
+  - No additional restrictions: You may not apply legal terms or technological
+    measures that legally restrict others from doing anything the license permits.
+
+Full legal code: https://creativecommons.org/licenses/by-nc/4.0/legalcode
+Human-readable deed: https://creativecommons.org/licenses/by-nc/4.0/
+
+Note on upstream sources:
+  - Raw Dominick's Finer Foods scanner movement files from the Kilts Center for
+    Marketing (University of Chicago Booth School of Business) are NOT included
+    or redistributed in `data/`.
+  - Raw dunnhumby "Breakfast at the Frat" and UCI Online Retail (DOI:
+    10.24432/C5BW33, CC BY 4.0) transaction spreadsheets are NOT included or
+    redistributed in `data/`; see `THIRD_PARTY.md` for upstream terms.

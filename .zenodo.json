@@ -1,0 +1,23 @@
+{
+  "title": "quantum_pricing_compilation: hardware-aware quantum compilation for mixed-sign multilevel retail pricing",
+  "version": "1.0.0",
+  "upload_type": "software",
+  "license": "mit",
+  "creators": [
+    {
+      "name": "Chuklanov, Pavel"
+    }
+  ],
+  "description": "Code (qprice_compile), derived Dominick's Finer Foods numerical cross-elasticity matrices, analytical verification scripts, and benchmark outputs accompanying the paper \"Hardware-Aware Quantum Compilation for Mixed-Sign Multilevel Retail Pricing\". Source code is licensed under MIT; derived numerical matrices and benchmark outputs under data/ are licensed under CC BY-NC 4.0.",
+  "keywords": [
+    "quantum compilation",
+    "quantum annealing",
+    "QAOA",
+    "Walsh-Hadamard transform",
+    "Ising model",
+    "mixed-sign spin glass",
+    "minor embedding",
+    "ADMM",
+    "retail pricing"
+  ]
+}

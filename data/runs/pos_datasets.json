@@ -1,0 +1,206 @@
+{
+  "meta": {
+    "description": "Empirical POS interaction-structure summary for seven retail panels (Sec. II.B, SM Sec. S2, Table S1).",
+    "primary_dominicks_categories": [
+      "dominicks_beer",
+      "dominicks_canned_soup",
+      "dominicks_oj",
+      "dominicks_tuna"
+    ],
+    "external_sign_audit_panels": [
+      "dunnhumby_breakfast_full",
+      "uci_online_retail_daily",
+      "uci_online_retail_basket"
+    ],
+    "estimators": [
+      "dense_ols",
+      "sparse_omp_le8"
+    ]
+  },
+  "datasets": {
+    "dominicks_beer": {
+      "label": "Dominick's Beer",
+      "source": "Kilts Center Dominick's Finer Foods",
+      "raw_rows": 3990672,
+      "valid_rows": 1966148,
+      "M": 50,
+      "T": 220,
+      "n_stores": 64,
+      "promo_rate": 0.27706765,
+      "profit_mean_pct": 16.23366392,
+      "profit_median_pct": 19.82,
+      "loss_leader_frac": 0.07424009,
+      "dense_ols": {
+        "n_edges": 1225,
+        "density": 1.0,
+        "f_halo": 0.47673469,
+        "eff_rank": 14.69763315,
+        "frustration_ratio": 0.50418367,
+        "dr_ising_obj": 4044342.49590438
+      },
+      "sparse_omp": {
+        "n_edges": 367,
+        "density": 0.29959184,
+        "f_halo": 0.55313351,
+        "deg_mean": 14.68,
+        "eff_rank": 10.95869455,
+        "frustration_ratio": 0.43177893,
+        "dr_ising_obj": 69924.93901138
+      }
+    },
+    "dominicks_canned_soup": {
+      "label": "Dominick's Canned Soup",
+      "source": "Kilts Center Dominick's Finer Foods",
+      "raw_rows": 500000,
+      "valid_rows": 500000,
+      "M": 50,
+      "T": 377,
+      "n_stores": 86,
+      "promo_rate": 0.126318,
+      "profit_mean_pct": 25.0524272,
+      "profit_median_pct": 25.29,
+      "loss_leader_frac": 0.00756,
+      "dense_ols": {
+        "n_edges": 1225,
+        "density": 1.0,
+        "f_halo": 0.47510204,
+        "eff_rank": 23.50978415,
+        "frustration_ratio": 0.49397959,
+        "dr_ising_obj": 12248466.59409967
+      },
+      "sparse_omp": {
+        "n_edges": 365,
+        "density": 0.29795918,
+        "f_halo": 0.44109589,
+        "deg_mean": 14.6,
+        "eff_rank": 28.68938285,
+        "frustration_ratio": 0.4952381,
+        "dr_ising_obj": 501024.45227736
+      }
+    },
+    "dominicks_oj": {
+      "label": "Dominick's Orange Juice",
+      "source": "Kilts Center Dominick's Finer Foods",
+      "raw_rows": 106139,
+      "valid_rows": 106139,
+      "M": 11,
+      "T": 121,
+      "n_stores": 83,
+      "promo_rate": 0.44730966,
+      "profit_mean_pct": 27.81474504,
+      "profit_median_pct": 29.09,
+      "loss_leader_frac": 9.42e-06,
+      "dense_ols": {
+        "n_edges": 55,
+        "density": 1.0,
+        "f_halo": 0.4,
+        "eff_rank": 5.74549416,
+        "frustration_ratio": 0.51515152,
+        "dr_ising_obj": 12970.29523037
+      },
+      "sparse_omp": {
+        "n_edges": 54,
+        "density": 0.98181818,
+        "f_halo": 0.37037037,
+        "deg_mean": 9.81818182,
+        "eff_rank": 5.73089076,
+        "frustration_ratio": 0.48717949,
+        "dr_ising_obj": 3547.64986889
+      }
+    },
+    "dominicks_tuna": {
+      "label": "Dominick's Tuna",
+      "source": "Kilts Center Dominick's Finer Foods",
+      "raw_rows": 2366,
+      "valid_rows": 2366,
+      "M": 7,
+      "T": 338,
+      "n_stores": 85,
+      "promo_rate": 0.49323753,
+      "profit_mean_pct": 27.34948683,
+      "profit_median_pct": 27.86496586,
+      "loss_leader_frac": 0.0046492,
+      "dense_ols": {
+        "n_edges": 21,
+        "density": 1.0,
+        "f_halo": 0.38095238,
+        "eff_rank": 4.81711027,
+        "frustration_ratio": 0.42857143,
+        "dr_ising_obj": 2069.1443523
+      },
+      "sparse_omp": {
+        "n_edges": 21,
+        "density": 1.0,
+        "f_halo": 0.38095238,
+        "deg_mean": 6.0,
+        "eff_rank": 4.81711323,
+        "frustration_ratio": 0.42857143,
+        "dr_ising_obj": 2069.01762666
+      }
+    },
+    "dunnhumby_breakfast_full": {
+      "label": "dunnhumby Breakfast (full)",
+      "source": "dunnhumby Breakfast at the Frat",
+      "M": 52,
+      "T": 156,
+      "n_stores": 77,
+      "promo_rate": null,
+      "dense_ols": {
+        "n_edges": 1326,
+        "density": 1.0,
+        "f_halo": 0.521870286576169,
+        "eff_rank": 23.825179163079678,
+        "frustration_ratio": 0.5146606334841629
+      },
+      "sparse_omp": {
+        "n_edges": 256,
+        "density": 0.19306184012066366,
+        "f_halo": 0.54296875,
+        "deg_mean": 9.846153846153847,
+        "eff_rank": 16.486661542359393,
+        "frustration_ratio": 0.4411764705882353
+      }
+    },
+    "uci_online_retail_daily": {
+      "label": "UCI Online Retail (daily)",
+      "source": "UCI Online Retail (DOI: 10.24432/C5BW33)",
+      "M": 50,
+      "T": 305,
+      "n_stores": 1,
+      "promo_rate": null,
+      "dense_ols": {
+        "n_edges": 1225,
+        "density": 1.0,
+        "f_halo": 0.6008163265306122,
+        "eff_rank": 34.88410808350604,
+        "frustration_ratio": 0.48948979591836733
+      },
+      "sparse_omp": {
+        "n_edges": 146,
+        "density": 0.11918367346938775,
+        "f_halo": 0.678082191780822,
+        "deg_mean": 5.84,
+        "eff_rank": 31.827909392781287,
+        "frustration_ratio": 0.5294117647058824
+      }
+    },
+    "uci_online_retail_basket": {
+      "label": "UCI Online Retail (basket)",
+      "source": "UCI Online Retail invoices (DOI: 10.24432/C5BW33)",
+      "M": 50,
+      "T": null,
+      "n_invoices_active": 14047,
+      "n_invoices_total": 19598,
+      "n_stores": 1,
+      "promo_rate": null,
+      "structural": {
+        "n_edges": 1050,
+        "density": 0.8571428571428571,
+        "f_halo": 0.9647619047619047,
+        "deg_mean": 42.0,
+        "eff_rank": 25.938776504314777,
+        "frustration_ratio": 0.09255579333537145
+      }
+    }
+  }
+}

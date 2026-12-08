@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this software or the derived data files, please cite it as below."
+title: "quantum_pricing_compilation: hardware-aware quantum compilation for mixed-sign multilevel retail pricing"
+version: 1.0.0
+repository-code: "https://github.com/alpha7en/quantum_pricing_compilation"
+date-released: 2026-12-08
+license: MIT
+authors:
+  - family-names: Chuklanov
+    given-names: Pavel
+    email: chuklanov.pavel@gmail.com
+preferred-citation:
+  type: article
+  title: "Hardware-Aware Quantum Compilation for Mixed-Sign Multilevel Retail Pricing"
+  year: 2026
+  authors:
+    - family-names: Chuklanov
+      given-names: Pavel

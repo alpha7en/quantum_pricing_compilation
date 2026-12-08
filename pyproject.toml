@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qprice_compile"
+version = "1.0.0"
+description = "Hardware-aware quantum compilation for mixed-sign multilevel retail pricing"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Pavel Chuklanov", email = "chuklanov.pavel@gmail.com" }]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.13",
+]
+
+[project.optional-dependencies]
+experiments = [
+    "dwave-neal>=0.6.0",
+    "minorminer>=0.2.23",
+    "dwave-networkx>=0.8.19",
+    "qiskit>=2.0",
+    "highspy>=1.10",
+    "cvxpy>=1.5",
+    "pandas>=2.2",
+    "openpyxl>=3.1",
+    "matplotlib>=3.8",
+]
+
+[project.urls]
+Repository = "https://github.com/alpha7en/quantum_pricing_compilation"
+
+[tool.setuptools]
+packages = ["qprice_compile"]
